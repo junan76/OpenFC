@@ -1702,6 +1702,12 @@
 		(uuid "7274d18d-9e0b-442b-8281-d55653c546d1")
 	)
 	(junction
+		(at 185.42 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7744c4d7-cde7-4563-a8e9-8b12b7e78bb1")
+	)
+	(junction
 		(at 116.84 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1933,6 +1939,16 @@
 	)
 	(wire
 		(pts
+			(xy 163.83 90.17) (xy 171.45 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28500e13-0b9d-44eb-9e93-54c70fbd9455")
+	)
+	(wire
+		(pts
 			(xy 68.58 124.46) (xy 91.44 124.46)
 		)
 		(stroke
@@ -1983,7 +1999,17 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 101.6) (xy 176.53 101.6)
+			(xy 185.42 101.6) (xy 194.31 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33161531-0084-420f-8dfa-08ff6a057ecc")
+	)
+	(wire
+		(pts
+			(xy 167.64 101.6) (xy 171.45 101.6)
 		)
 		(stroke
 			(width 0)
@@ -2010,6 +2036,16 @@
 			(type default)
 		)
 		(uuid "3ae472ee-2dc1-4aaa-9bbf-67cc2917ca09")
+	)
+	(wire
+		(pts
+			(xy 179.07 90.17) (xy 185.42 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c77137f-c7ae-4c85-ab00-44f2f4428db7")
 	)
 	(wire
 		(pts
@@ -2273,7 +2309,7 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 101.6) (xy 194.31 101.6)
+			(xy 179.07 101.6) (xy 185.42 101.6)
 		)
 		(stroke
 			(width 0)
@@ -2583,6 +2619,16 @@
 	)
 	(wire
 		(pts
+			(xy 185.42 90.17) (xy 185.42 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd4a28df-0de0-4160-af11-2cd842b0d251")
+	)
+	(wire
+		(pts
 			(xy 247.65 104.14) (xy 262.89 104.14)
 		)
 		(stroke
@@ -2691,6 +2737,16 @@
 		)
 		(uuid "ffb3415a-0e98-46bb-b9f8-5bb0407be663")
 	)
+	(label "VBAT_5V"
+		(at 156.21 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "752eb6d8-decf-4482-8e22-8e7c72de7f36")
+	)
 	(global_label "3V3_GYRO"
 		(shape output)
 		(at 262.89 35.56 0)
@@ -2736,6 +2792,17 @@
 			(justify right)
 		)
 		(uuid "553b0800-c953-4d85-b5b0-ae26528ee772")
+	)
+	(hierarchical_label "USB_5V"
+		(shape input)
+		(at 163.83 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9040d773-6fa9-4ad2-b9f9-e4e9392db7cb")
 	)
 	(hierarchical_label "VBAT"
 		(shape input)
@@ -3514,7 +3581,7 @@
 	)
 	(symbol
 		(lib_id "Diode:SS34")
-		(at 180.34 101.6 0)
+		(at 175.26 101.6 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3526,7 +3593,7 @@
 		(fields_autoplaced yes)
 		(uuid "3caaf937-ef95-4b98-9ee7-d2934857e6a2")
 		(property "Reference" "D1"
-			(at 180.6575 95.25 0)
+			(at 175.5775 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3536,7 +3603,7 @@
 			)
 		)
 		(property "Value" "SS34"
-			(at 180.6575 97.79 0)
+			(at 175.5775 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3546,7 +3613,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 180.34 106.045 0)
+			(at 175.26 106.045 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3557,7 +3624,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/88751/ss32.pdf"
-			(at 180.34 101.6 0)
+			(at 175.26 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3568,7 +3635,7 @@
 			)
 		)
 		(property "Description" "40V 3A Schottky Diode, SMA"
-			(at 180.34 101.6 0)
+			(at 175.26 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5243,6 +5310,87 @@
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/23ff73c2-1b9a-4158-a24e-564df91a872c"
 					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:SS34")
+		(at 175.26 90.17 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c87d057c-ffd2-425b-a675-48df116a2056")
+		(property "Reference" "D2"
+			(at 175.5775 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SS34"
+			(at 175.5775 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 175.26 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/88751/ss32.pdf"
+			(at 175.26 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "40V 3A Schottky Diode, SMA"
+			(at 175.26 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a8bf2061-4443-427a-bf47-30acf0455dd4")
+		)
+		(pin "2"
+			(uuid "e2476f68-bb75-4104-ad85-3ccd120efef2")
+		)
+		(instances
+			(project "OpenFC"
+				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/23ff73c2-1b9a-4158-a24e-564df91a872c"
+					(reference "D2")
 					(unit 1)
 				)
 			)
