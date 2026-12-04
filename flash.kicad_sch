@@ -1177,7 +1177,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3beb276b-85dc-4b30-ac71-8ecf47ddda47")
-		(property "Reference" "R13"
+		(property "Reference" "R12"
 			(at 104.14 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1199,7 +1199,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 106.68 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -1241,7 +1241,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/ca036780-a170-488b-a1b3-1fb7b4fb13d9"
-					(reference "R13")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -1259,7 +1259,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "73744cad-9aae-4932-b98d-22eb465999e7")
-		(property "Reference" "R14"
+		(property "Reference" "R13"
 			(at 120.65 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1281,7 +1281,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 123.19 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -1323,7 +1323,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/ca036780-a170-488b-a1b3-1fb7b4fb13d9"
-					(reference "R14")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -1341,7 +1341,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "76f98bdf-d781-4674-b5ea-38fd36e9783f")
-		(property "Reference" "U9"
+		(property "Reference" "U5"
 			(at 149.86 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1457,7 +1457,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/ca036780-a170-488b-a1b3-1fb7b4fb13d9"
-					(reference "U9")
+					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -1475,7 +1475,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "79bb1243-dec4-41c5-a9b7-d8e3768abaf2")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR037"
 			(at 200.66 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -1536,7 +1536,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/ca036780-a170-488b-a1b3-1fb7b4fb13d9"
-					(reference "#PWR031")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -1554,7 +1554,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a8929c85-b784-47b1-9466-cea6f39ab865")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR034"
 			(at 123.19 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -1614,7 +1614,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/ca036780-a170-488b-a1b3-1fb7b4fb13d9"
-					(reference "#PWR033")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -1632,7 +1632,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a9f1242c-8d89-4dfc-a246-22490a2a95ff")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR036"
 			(at 177.8 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -1692,7 +1692,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/ca036780-a170-488b-a1b3-1fb7b4fb13d9"
-					(reference "#PWR030")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -1710,7 +1710,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "deeb22bc-8b62-435b-a165-c4b1b6741e93")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR035"
 			(at 151.13 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -1770,7 +1770,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/ca036780-a170-488b-a1b3-1fb7b4fb13d9"
-					(reference "#PWR029")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -1808,7 +1808,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 186.69 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -1868,7 +1868,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f3bddbea-13c7-4128-82b8-79ceab8b2459")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR033"
 			(at 120.65 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -1928,7 +1928,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/ca036780-a170-488b-a1b3-1fb7b4fb13d9"
-					(reference "#PWR028")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)

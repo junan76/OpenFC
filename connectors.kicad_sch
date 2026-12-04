@@ -1930,7 +1930,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0cbd46e6-68b9-4ad3-98ce-ee706733cab5")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR049"
 			(at 60.96 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -1990,7 +1990,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "#PWR016")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -2008,7 +2008,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1d430d5a-77a7-43b4-9c63-48bd19bd7f41")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR052"
 			(at 86.36 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2069,7 +2069,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "#PWR042")
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -2087,7 +2087,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3728823a-8fd5-4b02-9f8c-1280b394165a")
-		(property "Reference" "U4"
+		(property "Reference" "U10"
 			(at 99.4411 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2166,7 +2166,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "U4")
+					(reference "U10")
 					(unit 1)
 				)
 			)
@@ -2184,7 +2184,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5b86b337-bf97-4bb5-8640-84f8f459bc9c")
-		(property "Reference" "C13"
+		(property "Reference" "C38"
 			(at 104.14 35.56 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2204,7 +2204,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 104.14 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -2246,7 +2246,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "C13")
+					(reference "C38")
 					(unit 1)
 				)
 			)
@@ -2263,7 +2263,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6de42b9d-57e6-4388-8d6e-89af5bfac68e")
-		(property "Reference" "R19"
+		(property "Reference" "R21"
 			(at 73.152 61.214 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2283,7 +2283,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 68.58 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2325,7 +2325,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "R19")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -2344,7 +2344,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "88221fd2-e76c-4517-95b4-bd055bb1c266")
-		(property "Reference" "USB4"
+		(property "Reference" "USB1"
 			(at 48.26 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2481,7 +2481,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "USB4")
+					(reference "USB1")
 					(unit 1)
 				)
 			)
@@ -2499,7 +2499,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "88b09376-1b4c-4459-877f-61aaabe1b228")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR053"
 			(at 97.79 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -2559,7 +2559,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "#PWR044")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -2577,7 +2577,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ab836d6a-8297-4220-8a24-242d96243447")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR051"
 			(at 86.36 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -2638,7 +2638,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "#PWR043")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -2656,7 +2656,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ce0f39f4-0d89-441f-85ca-530c2eaec176")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR048"
 			(at 35.56 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -2716,7 +2716,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "#PWR014")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -2733,7 +2733,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dd5eacfc-b749-44bd-8304-9f2a4efe0e73")
-		(property "Reference" "R18"
+		(property "Reference" "R20"
 			(at 73.152 45.974 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2753,7 +2753,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 68.58 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -2795,7 +2795,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "R18")
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -2813,7 +2813,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e6d15e25-f0c9-49e0-aad2-ab94adc46acd")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR050"
 			(at 60.96 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -2873,7 +2873,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "#PWR015")
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -2891,7 +2891,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f01d0e71-17cd-4674-afb2-8b5ae4046560")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR054"
 			(at 116.84 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -2952,7 +2952,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "#PWR045")
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
