@@ -6,8 +6,8 @@
 	(paper "A4")
 	(lib_symbols)
 	(sheet
-		(at 190.5 113.03)
-		(size 24.13 21.59)
+		(at 62.23 57.15)
+		(size 43.18 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -22,7 +22,7 @@
 		)
 		(uuid "23ff73c2-1b9a-4158-a24e-564df91a872c")
 		(property "Sheetname" "POWER"
-			(at 190.5 112.3184 0)
+			(at 62.23 56.4384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33,7 +33,7 @@
 			)
 		)
 		(property "Sheetfile" "power.kicad_sch"
-			(at 190.5 135.2046 0)
+			(at 62.23 72.9746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -44,7 +44,7 @@
 			)
 		)
 		(pin "VBAT" input
-			(at 214.63 118.11 0)
+			(at 85.09 57.15 90)
 			(uuid "f9b3e494-48e4-4642-95c0-8eeb3e7b7941")
 			(effects
 				(font
@@ -54,7 +54,7 @@
 			)
 		)
 		(pin "USB_5V" input
-			(at 214.63 123.19 0)
+			(at 88.9 57.15 90)
 			(uuid "9ed3a3dd-9b46-4329-b58a-02c8b4e81499")
 			(effects
 				(font
@@ -64,13 +64,13 @@
 			)
 		)
 		(pin "ADC_VBAT" output
-			(at 190.5 124.46 180)
+			(at 105.41 64.77 0)
 			(uuid "f86702c2-1688-4f15-8d29-b54f5374607b")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(instances
@@ -82,8 +82,8 @@
 		)
 	)
 	(sheet
-		(at 66.04 58.42)
-		(size 22.86 22.86)
+		(at 62.23 93.98)
+		(size 43.18 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -97,8 +97,8 @@
 			(color 0 0 0 0)
 		)
 		(uuid "3a99474d-bacf-4365-9414-f20eff6c4c3f")
-		(property "Sheetname" "SENSORS"
-			(at 66.04 57.7084 0)
+		(property "Sheetname" "IMU"
+			(at 62.23 93.2684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -109,7 +109,7 @@
 			)
 		)
 		(property "Sheetfile" "sensors.kicad_sch"
-			(at 66.04 81.8646 0)
+			(at 62.23 109.8046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -120,7 +120,7 @@
 			)
 		)
 		(pin "GYRO_CS" input
-			(at 88.9 62.23 0)
+			(at 105.41 96.52 0)
 			(uuid "7accbb22-721e-4cac-813a-564895d6643d")
 			(effects
 				(font
@@ -130,7 +130,7 @@
 			)
 		)
 		(pin "GYRO_INT" output
-			(at 88.9 77.47 0)
+			(at 105.41 106.68 0)
 			(uuid "3fbd2fe1-9129-4661-842a-1ee17de1ef3a")
 			(effects
 				(font
@@ -140,7 +140,7 @@
 			)
 		)
 		(pin "GYRO_MISO" output
-			(at 88.9 69.85 0)
+			(at 105.41 101.6 0)
 			(uuid "c959ef8b-e1b1-4ae5-a1ea-3d6ed38f992a")
 			(effects
 				(font
@@ -150,7 +150,7 @@
 			)
 		)
 		(pin "GYRO_MOSI" input
-			(at 88.9 73.66 0)
+			(at 105.41 104.14 0)
 			(uuid "cbdab28f-0817-49b8-b743-6fa9e30294a9")
 			(effects
 				(font
@@ -160,7 +160,7 @@
 			)
 		)
 		(pin "GYRO_SCLK" input
-			(at 88.9 66.04 0)
+			(at 105.41 99.06 0)
 			(uuid "6bae76a9-5ab4-4763-9534-e02d646987c5")
 			(effects
 				(font
@@ -179,7 +179,7 @@
 	)
 	(sheet
 		(at 190.5 57.15)
-		(size 30.48 41.91)
+		(size 43.18 86.36)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -205,7 +205,7 @@
 			)
 		)
 		(property "Sheetfile" "connectors.kicad_sch"
-			(at 190.5 99.6446 0)
+			(at 190.5 144.0946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -216,7 +216,7 @@
 			)
 		)
 		(pin "USB_5V" output
-			(at 220.98 64.77 0)
+			(at 212.09 57.15 90)
 			(uuid "cbcb3b03-9706-4e04-9177-dd95209bdea2")
 			(effects
 				(font
@@ -226,7 +226,7 @@
 			)
 		)
 		(pin "USB_DN" bidirectional
-			(at 190.5 66.04 180)
+			(at 190.5 72.39 180)
 			(uuid "1b12708f-bf3c-4290-96a5-a0631fee2acb")
 			(effects
 				(font
@@ -236,8 +236,198 @@
 			)
 		)
 		(pin "USB_DP" bidirectional
-			(at 190.5 69.85 180)
+			(at 190.5 74.93 180)
 			(uuid "afa13e30-70ab-4b9f-82fa-36812e4e078a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RX5" output
+			(at 190.5 86.36 180)
+			(uuid "ec4cb54d-1066-4de0-af16-d08ca59c5b0b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MOTOR3" output
+			(at 190.5 93.98 180)
+			(uuid "606b3fdf-f19c-4674-94eb-98f53b7c4381")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MOTOR1" output
+			(at 190.5 88.9 180)
+			(uuid "9111c834-d306-43ce-933f-f5f56a9ea2e6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SWDIO" bidirectional
+			(at 190.5 62.23 180)
+			(uuid "7416bc11-db58-45d0-9a6c-a8248299f816")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MOTOR4" output
+			(at 190.5 96.52 180)
+			(uuid "a3686e00-aa7e-4082-ac91-72288e556b2f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VBAT" output
+			(at 215.9 57.15 90)
+			(uuid "43d84a3d-687b-494b-8b0d-006c8be627d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADC_CUR" output
+			(at 190.5 83.82 180)
+			(uuid "9c8f61e4-afc5-4cdb-b1e9-d49f09cd642e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SWCLK" output
+			(at 190.5 64.77 180)
+			(uuid "89b2dbb8-392e-4633-807a-a78862dc74b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MOTOR2" output
+			(at 190.5 91.44 180)
+			(uuid "0e97ef69-6c2a-4f78-b5cd-e2e25fa59ddf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RX3" output
+			(at 190.5 124.46 180)
+			(uuid "d23c6e83-6256-4a85-9bbe-c00e8a480e72")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RX2" output
+			(at 190.5 118.11 180)
+			(uuid "aa165a3e-2a6b-45a6-800f-deff5d0f1124")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RX6" output
+			(at 190.5 137.16 180)
+			(uuid "246abaad-6295-44e6-b033-6b75b4778805")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TX4" input
+			(at 190.5 128.27 180)
+			(uuid "00794bbd-8ab7-42ae-8390-7ee287f8e583")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TX3" input
+			(at 190.5 121.92 180)
+			(uuid "fb74bc71-7e8b-4597-a16d-7ed23b9a3b9b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TX1" input
+			(at 190.5 109.22 180)
+			(uuid "d9c738d7-ed69-48fa-8f60-67243179184f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RX4" output
+			(at 190.5 130.81 180)
+			(uuid "aa48bceb-ffc9-4d92-bd42-18d8a39ac49e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TX6" input
+			(at 190.5 134.62 180)
+			(uuid "d5c365f2-23b2-4cd3-8a1d-088683d6d7b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RX1" output
+			(at 190.5 111.76 180)
+			(uuid "5dbf8695-0c0e-4170-98ae-48ab7aa92b83")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TX2" input
+			(at 190.5 115.57 180)
+			(uuid "f4f31692-a597-47a9-aee3-122f9452ae81")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -254,8 +444,8 @@
 		)
 	)
 	(sheet
-		(at 66.04 92.71)
-		(size 22.86 20.32)
+		(at 62.23 128.27)
+		(size 43.18 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -270,7 +460,7 @@
 		)
 		(uuid "ca036780-a170-488b-a1b3-1fb7b4fb13d9")
 		(property "Sheetname" "FLASH"
-			(at 66.04 91.9984 0)
+			(at 62.23 127.5584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -281,7 +471,7 @@
 			)
 		)
 		(property "Sheetfile" "flash.kicad_sch"
-			(at 66.04 113.6146 0)
+			(at 62.23 144.0946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -292,7 +482,7 @@
 			)
 		)
 		(pin "FLASH_MISO" output
-			(at 88.9 110.49 0)
+			(at 105.41 137.16 0)
 			(uuid "64c7d4dd-741b-4509-b9db-433e3989fbca")
 			(effects
 				(font
@@ -302,7 +492,7 @@
 			)
 		)
 		(pin "FLASH_CS" input
-			(at 88.9 95.25 0)
+			(at 105.41 132.08 0)
 			(uuid "e2fb1a3b-40d8-4be6-beaf-d4372df0e767")
 			(effects
 				(font
@@ -312,7 +502,7 @@
 			)
 		)
 		(pin "FLASH_SCLK" input
-			(at 88.9 100.33 0)
+			(at 105.41 134.62 0)
 			(uuid "29379293-4eb9-4268-aaf2-af20ac460abf")
 			(effects
 				(font
@@ -322,7 +512,7 @@
 			)
 		)
 		(pin "FLASH_MOSI" input
-			(at 88.9 105.41 0)
+			(at 105.41 139.7 0)
 			(uuid "823317b4-708b-41bb-9b73-60ee93380e6f")
 			(effects
 				(font
@@ -341,7 +531,7 @@
 	)
 	(sheet
 		(at 125.73 57.15)
-		(size 43.18 81.28)
+		(size 43.18 86.36)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -367,7 +557,7 @@
 			)
 		)
 		(property "Sheetfile" "mcu.kicad_sch"
-			(at 125.73 139.0146 0)
+			(at 125.73 144.0946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -375,6 +565,306 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "USB_DP" bidirectional
+			(at 168.91 74.93 0)
+			(uuid "fc73f963-cedf-431c-ac22-05778dd2806d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SWDIO" bidirectional
+			(at 168.91 62.23 0)
+			(uuid "3b1029fa-7505-4aaf-87ee-7800472c8071")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MOTOR1" output
+			(at 168.91 88.9 0)
+			(uuid "a0bae7b7-91a5-4e0f-bfb2-0ef0f6ce7257")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GYRO_CS" output
+			(at 125.73 96.52 180)
+			(uuid "5f332ee9-cb3b-4a2d-a20f-6ab95a30c0e6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SWCLK" input
+			(at 168.91 64.77 0)
+			(uuid "aa29b539-42a7-43a1-9cb0-2bd18c4b6a97")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MOTOR2" output
+			(at 168.91 91.44 0)
+			(uuid "6eab0b89-baa1-4bb9-875f-77129fd6f9e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GYRO_INT" input
+			(at 125.73 106.68 180)
+			(uuid "4894ffff-4b2d-44ed-bf61-d2f21508251c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MOTOR4" output
+			(at 168.91 96.52 0)
+			(uuid "f9fe4ca4-8c68-4ad2-ae1a-06b1d71ec1a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GYRO_MISO" input
+			(at 125.73 101.6 180)
+			(uuid "64688883-253e-4d10-b26b-a469348deec9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_DN" bidirectional
+			(at 168.91 72.39 0)
+			(uuid "b81ce58e-1837-4cb2-b45c-d0a26fe9100e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RX5" input
+			(at 168.91 86.36 0)
+			(uuid "49f73bbe-bb61-47b4-a57c-17f802449805")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GYRO_MOSI" output
+			(at 125.73 104.14 180)
+			(uuid "7dc9fa48-84f5-49e9-a230-42dc6da3f61a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MOTOR3" output
+			(at 168.91 93.98 0)
+			(uuid "a817dd7b-49ce-4955-9902-15ed024323e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GYRO_SCLK" output
+			(at 125.73 99.06 180)
+			(uuid "33b82bf9-674b-4767-8cf6-2eef4855f38d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FLASH_CS" output
+			(at 125.73 132.08 180)
+			(uuid "426fad7b-9990-4d16-952d-f81940c46fc7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FLASH_SCLK" output
+			(at 125.73 134.62 180)
+			(uuid "c5552262-10b3-4396-8195-86a021549e86")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FLASH_MISO" input
+			(at 125.73 137.16 180)
+			(uuid "5528f1c7-9387-4fef-a4cf-295e1568afb7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FLASH_MOSI" output
+			(at 125.73 139.7 180)
+			(uuid "9d8f5f5d-c992-476f-b7a7-98b505b7b892")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ADC_VBAT" input
+			(at 125.73 64.77 180)
+			(uuid "a4abf58f-3eb6-4f07-9677-055cb9b70637")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ADC_CUR" input
+			(at 168.91 83.82 0)
+			(uuid "c5d95dff-12a0-4755-bb01-dc6edf25b1e7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TX3" output
+			(at 168.91 121.92 0)
+			(uuid "016765a7-8f2c-434e-8e29-08a6475dba75")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TX1" output
+			(at 168.91 109.22 0)
+			(uuid "c144160f-5067-4ed3-8e7e-3e2f32e28c4f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RX2" input
+			(at 168.91 118.11 0)
+			(uuid "7a14dce8-eb75-4865-8402-7d2f5053f1ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RX4" input
+			(at 168.91 130.81 0)
+			(uuid "a13141c7-f96f-4721-9fb0-d01183b653ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TX6" output
+			(at 168.91 134.62 0)
+			(uuid "a464d5a2-f7fe-42a2-aae5-e69ee3a5c4d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TX2" output
+			(at 168.91 115.57 0)
+			(uuid "eb820531-9cea-4b17-ac14-1697bd110a6c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RX3" input
+			(at 168.91 124.46 0)
+			(uuid "7a9731af-c368-4dd3-a876-4758c71b3cd4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RX6" input
+			(at 168.91 137.16 0)
+			(uuid "def3b39d-5f64-4bde-b20a-8cae2ab7ad4d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TX4" output
+			(at 168.91 128.27 0)
+			(uuid "0fc7a940-94a7-41c0-a39d-ad9efd4e340d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RX1" input
+			(at 168.91 111.76 0)
+			(uuid "14f0922a-bd65-46e8-8362-93f71595fd6e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
