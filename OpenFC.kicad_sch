@@ -6,7 +6,7 @@
 	(paper "A4")
 	(lib_symbols)
 	(sheet
-		(at 194.31 115.57)
+		(at 190.5 113.03)
 		(size 24.13 21.59)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -22,7 +22,7 @@
 		)
 		(uuid "23ff73c2-1b9a-4158-a24e-564df91a872c")
 		(property "Sheetname" "POWER"
-			(at 194.31 114.8584 0)
+			(at 190.5 112.3184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33,7 +33,7 @@
 			)
 		)
 		(property "Sheetfile" "power.kicad_sch"
-			(at 194.31 137.7446 0)
+			(at 190.5 135.2046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41,6 +41,36 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "VBAT" input
+			(at 214.63 118.11 0)
+			(uuid "f9b3e494-48e4-4642-95c0-8eeb3e7b7941")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_5V" input
+			(at 214.63 123.19 0)
+			(uuid "9ed3a3dd-9b46-4329-b58a-02c8b4e81499")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADC_VBAT" output
+			(at 190.5 124.46 180)
+			(uuid "f86702c2-1688-4f15-8d29-b54f5374607b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -89,6 +119,56 @@
 				(justify left top)
 			)
 		)
+		(pin "GYRO_CS" input
+			(at 88.9 62.23 0)
+			(uuid "7accbb22-721e-4cac-813a-564895d6643d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GYRO_INT" output
+			(at 88.9 77.47 0)
+			(uuid "3fbd2fe1-9129-4661-842a-1ee17de1ef3a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GYRO_MISO" output
+			(at 88.9 69.85 0)
+			(uuid "c959ef8b-e1b1-4ae5-a1ea-3d6ed38f992a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GYRO_MOSI" input
+			(at 88.9 73.66 0)
+			(uuid "cbdab28f-0817-49b8-b743-6fa9e30294a9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GYRO_SCLK" input
+			(at 88.9 66.04 0)
+			(uuid "6bae76a9-5ab4-4763-9534-e02d646987c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e"
@@ -98,8 +178,8 @@
 		)
 	)
 	(sheet
-		(at 194.31 59.69)
-		(size 22.86 29.21)
+		(at 190.5 57.15)
+		(size 30.48 41.91)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -114,7 +194,7 @@
 		)
 		(uuid "69b74d2e-c2c0-4916-bf6b-37c486e4425b")
 		(property "Sheetname" "CONNECTORS"
-			(at 194.31 58.9784 0)
+			(at 190.5 56.4384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -125,7 +205,7 @@
 			)
 		)
 		(property "Sheetfile" "connectors.kicad_sch"
-			(at 194.31 89.4846 0)
+			(at 190.5 99.6446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -133,6 +213,36 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "USB_5V" output
+			(at 220.98 64.77 0)
+			(uuid "cbcb3b03-9706-4e04-9177-dd95209bdea2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_DN" bidirectional
+			(at 190.5 66.04 180)
+			(uuid "1b12708f-bf3c-4290-96a5-a0631fee2acb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_DP" bidirectional
+			(at 190.5 69.85 180)
+			(uuid "afa13e30-70ab-4b9f-82fa-36812e4e078a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -179,6 +289,46 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "FLASH_MISO" output
+			(at 88.9 110.49 0)
+			(uuid "64c7d4dd-741b-4509-b9db-433e3989fbca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FLASH_CS" input
+			(at 88.9 95.25 0)
+			(uuid "e2fb1a3b-40d8-4be6-beaf-d4372df0e767")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FLASH_SCLK" input
+			(at 88.9 100.33 0)
+			(uuid "29379293-4eb9-4268-aaf2-af20ac460abf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FLASH_MOSI" input
+			(at 88.9 105.41 0)
+			(uuid "823317b4-708b-41bb-9b73-60ee93380e6f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -231,52 +381,6 @@
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e"
 					(page "2")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 64.77 123.19)
-		(size 25.4 19.05)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "fbdb69f4-fd72-4d8d-bac7-a6bec5573257")
-		(property "Sheetname" "OSD"
-			(at 64.77 122.4784 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "osd.kicad_sch"
-			(at 64.77 142.8246 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "OpenFC"
-				(path "/03b2a324-d75a-4fd3-809e-e9820437662e"
-					(page "4")
 				)
 			)
 		)

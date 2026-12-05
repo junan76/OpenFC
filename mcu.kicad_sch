@@ -2871,6 +2871,10 @@
 		(color 0 0 0 0)
 		(uuid "fe825a4a-8af1-457b-8261-5b9a80c154af")
 	)
+	(no_connect
+		(at 125.73 100.33)
+		(uuid "7d909829-891d-496e-a009-40494d1a30d6")
+	)
 	(wire
 		(pts
 			(xy 218.44 41.91) (xy 218.44 48.26)
@@ -3811,6 +3815,160 @@
 		)
 		(uuid "e21288c9-2932-4ff3-b612-5cfe58239e03")
 	)
+	(hierarchical_label "SWCLK"
+		(shape input)
+		(at 166.37 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1947a6b9-61bb-4bae-ac66-e24039b2312e")
+	)
+	(hierarchical_label "MOTOR2"
+		(shape output)
+		(at 166.37 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2cba5aef-a88e-4a10-af04-22859612cb5b")
+	)
+	(hierarchical_label "GYRO_MISO"
+		(shape input)
+		(at 166.37 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "32b15ec1-ae2a-45e7-a5f7-365f230d92df")
+	)
+	(hierarchical_label "USB_DN"
+		(shape bidirectional)
+		(at 166.37 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "33d922ae-6014-4a66-9418-009fd40f99d7")
+	)
+	(hierarchical_label "MOTOR1"
+		(shape output)
+		(at 166.37 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "361cad7b-68fe-4700-998b-59751c2ac6d8")
+	)
+	(hierarchical_label "GYRO_CS"
+		(shape output)
+		(at 166.37 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "372301e5-b676-4c16-8274-a2d704bd3ae7")
+	)
+	(hierarchical_label "GYRO_INT"
+		(shape input)
+		(at 125.73 85.09 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "51ec2e12-d4ab-4788-afc2-ffee539dccba")
+	)
+	(hierarchical_label "MOTOR4"
+		(shape output)
+		(at 166.37 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6c9c17cd-362b-4398-b642-8194f2e6e475")
+	)
+	(hierarchical_label "USB_DP"
+		(shape bidirectional)
+		(at 166.37 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "713a5b8c-e047-4f92-960c-5fd249093afc")
+	)
+	(hierarchical_label "SWDIO"
+		(shape bidirectional)
+		(at 166.37 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8a9acd1c-de33-4356-89c7-a31509a9bc48")
+	)
+	(hierarchical_label "MOTOR3"
+		(shape output)
+		(at 166.37 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c41c4bb5-b45c-4d2b-bb9e-6e1950d528c0")
+	)
+	(hierarchical_label "GYRO_SCLK"
+		(shape output)
+		(at 166.37 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d3eece94-c7f9-44ff-84d5-e04d2a179b20")
+	)
+	(hierarchical_label "RX5"
+		(shape input)
+		(at 125.73 64.77 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fae655ea-a5db-4102-9fa0-acee0f83332a")
+	)
+	(hierarchical_label "GYRO_MOSI"
+		(shape output)
+		(at 166.37 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fb1c6eae-f297-4a09-a30b-67402daa927e")
+	)
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 107.95 128.27 0)
@@ -3905,7 +4063,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0176c7ca-1f57-42ee-ab4e-7f1593b72c4b")
-		(property "Reference" "R4"
+		(property "Reference" "R5"
 			(at 255.27 125.7299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3969,7 +4127,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/f784b2dd-0f07-48ea-aab3-46efdfb7f07c"
-					(reference "R4")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -3987,7 +4145,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0b9c3e88-ccab-45eb-9b69-17d7130bb2f2")
-		(property "Reference" "C11"
+		(property "Reference" "C9"
 			(at 238.76 119.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4051,7 +4209,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/f784b2dd-0f07-48ea-aab3-46efdfb7f07c"
-					(reference "C11")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -4069,7 +4227,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1121f608-e4e8-48c0-aa5b-73f1746fa22b")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR03"
 			(at 107.95 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -4129,7 +4287,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/f784b2dd-0f07-48ea-aab3-46efdfb7f07c"
-					(reference "#PWR02")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -4147,7 +4305,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "11605a99-fd52-4831-8b12-75e376e63381")
-		(property "Reference" "R1"
+		(property "Reference" "R3"
 			(at 182.88 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4209,7 +4367,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/f784b2dd-0f07-48ea-aab3-46efdfb7f07c"
-					(reference "R1")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -4227,7 +4385,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "11a3e1bf-073c-4f77-aaf2-19d099f1b5d3")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR02"
 			(at 107.95 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -4287,7 +4445,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/f784b2dd-0f07-48ea-aab3-46efdfb7f07c"
-					(reference "#PWR03")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -4415,7 +4573,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "28c623fc-f0c0-4849-9623-a3f914832836")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR05"
 			(at 140.97 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -4475,7 +4633,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/f784b2dd-0f07-48ea-aab3-46efdfb7f07c"
-					(reference "#PWR04")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -4493,7 +4651,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "328a720f-904e-4c5c-9510-3a151ea8109f")
-		(property "Reference" "C5"
+		(property "Reference" "C6"
 			(at 209.55 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4557,7 +4715,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/f784b2dd-0f07-48ea-aab3-46efdfb7f07c"
-					(reference "C5")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -4575,7 +4733,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3469d46d-43be-46a3-9914-d4c89e675de5")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR07"
 			(at 196.85 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -4635,7 +4793,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/f784b2dd-0f07-48ea-aab3-46efdfb7f07c"
-					(reference "#PWR06")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -4653,7 +4811,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "372e76e7-b5ff-4dac-94b3-dcfacbef44c3")
-		(property "Reference" "R20"
+		(property "Reference" "R2"
 			(at 137.16 165.1 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4715,7 +4873,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/f784b2dd-0f07-48ea-aab3-46efdfb7f07c"
-					(reference "R20")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -4732,7 +4890,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3764759f-26ec-4468-a565-bd3598799e03")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR04"
 			(at 114.3 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -4792,7 +4950,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/f784b2dd-0f07-48ea-aab3-46efdfb7f07c"
-					(reference "#PWR07")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -4810,7 +4968,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5576285a-e209-463a-a4eb-12f4544ba6a1")
-		(property "Reference" "R3"
+		(property "Reference" "R4"
 			(at 238.76 132.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4874,7 +5032,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/f784b2dd-0f07-48ea-aab3-46efdfb7f07c"
-					(reference "R3")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -4983,7 +5141,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "602cee5b-a2cc-438c-aae7-06f44fce523b")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR08"
 			(at 236.22 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -5043,7 +5201,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/f784b2dd-0f07-48ea-aab3-46efdfb7f07c"
-					(reference "#PWR09")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -5061,7 +5219,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "72b0db28-5a81-4847-8892-6eeb696dc6b9")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR010"
 			(at 236.22 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -5121,7 +5279,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/f784b2dd-0f07-48ea-aab3-46efdfb7f07c"
-					(reference "#PWR011")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -5139,7 +5297,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "72f3428c-2661-43f8-939d-c45703873e89")
-		(property "Reference" "C10"
+		(property "Reference" "C11"
 			(at 256.54 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5203,7 +5361,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/f784b2dd-0f07-48ea-aab3-46efdfb7f07c"
-					(reference "C10")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -5221,7 +5379,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "86e8b07d-7e5e-469b-843b-89e568c46214")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR09"
 			(at 236.22 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -5281,7 +5439,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/f784b2dd-0f07-48ea-aab3-46efdfb7f07c"
-					(reference "#PWR010")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -5299,7 +5457,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8fdd998f-47e6-48ca-afcb-8bd9ff555c09")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR011"
 			(at 236.22 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -5359,7 +5517,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/f784b2dd-0f07-48ea-aab3-46efdfb7f07c"
-					(reference "#PWR012")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -5899,7 +6057,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cbedd032-e7f0-4c7c-b5fd-920b60587885")
-		(property "Reference" "SW2"
+		(property "Reference" "SW1"
 			(at 238.76 101.4749 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5996,7 +6154,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/f784b2dd-0f07-48ea-aab3-46efdfb7f07c"
-					(reference "SW2")
+					(reference "SW1")
 					(unit 1)
 				)
 			)
@@ -6014,7 +6172,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cfdf8b0a-9959-4dfa-a022-242370415ab5")
-		(property "Reference" "C9"
+		(property "Reference" "C10"
 			(at 245.11 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6078,7 +6236,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/f784b2dd-0f07-48ea-aab3-46efdfb7f07c"
-					(reference "C9")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -6178,7 +6336,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d1dafe2b-ce08-4d1c-9e99-85d3aa422ca1")
-		(property "Reference" "R2"
+		(property "Reference" "R1"
 			(at 137.16 153.67 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6240,7 +6398,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/f784b2dd-0f07-48ea-aab3-46efdfb7f07c"
-					(reference "R2")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -6258,7 +6416,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d9c1de5e-e6e3-4c63-bdea-bb6d89f75217")
-		(property "Reference" "C6"
+		(property "Reference" "C7"
 			(at 220.98 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6322,7 +6480,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/f784b2dd-0f07-48ea-aab3-46efdfb7f07c"
-					(reference "C6")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -6420,7 +6578,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e577e709-f0d0-420d-8ad7-a7c0fb68684e")
-		(property "Reference" "C7"
+		(property "Reference" "C4"
 			(at 117.602 45.974 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6484,7 +6642,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/f784b2dd-0f07-48ea-aab3-46efdfb7f07c"
-					(reference "C7")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -6502,7 +6660,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f8d7bd0a-b597-421e-9e42-9b5fb3abaf99")
-		(property "Reference" "C4"
+		(property "Reference" "C5"
 			(at 120.65 126.9999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6566,7 +6724,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/f784b2dd-0f07-48ea-aab3-46efdfb7f07c"
-					(reference "C4")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -6584,7 +6742,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fc06b29c-cade-4cec-bb08-b809cd3e49af")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR06"
 			(at 146.05 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -6644,7 +6802,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/f784b2dd-0f07-48ea-aab3-46efdfb7f07c"
-					(reference "#PWR05")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
