@@ -2740,6 +2740,12 @@
 		(uuid "036127c8-a014-4c7a-98c8-1087a4b00666")
 	)
 	(junction
+		(at 78.74 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0fbad151-7373-4c9d-9156-e8e98a746c7d")
+	)
+	(junction
 		(at 236.22 41.91)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2774,12 +2780,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4d47d967-93c7-4244-b47e-289952ddabc3")
-	)
-	(junction
-		(at 78.74 86.36)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5de90994-c274-463b-8ee5-189ee26a25fb")
 	)
 	(junction
 		(at 78.74 58.42)
@@ -2872,8 +2872,64 @@
 		(uuid "fe825a4a-8af1-457b-8261-5b9a80c154af")
 	)
 	(no_connect
+		(at 166.37 113.03)
+		(uuid "016479bc-018e-48f5-b5c2-ff73e0378bfc")
+	)
+	(no_connect
+		(at 125.73 102.87)
+		(uuid "029c824c-89e9-4645-ba44-ba6f2cc79cc2")
+	)
+	(no_connect
+		(at 166.37 49.53)
+		(uuid "1264b091-e7a5-46f0-8f97-40fb191e8672")
+	)
+	(no_connect
+		(at 125.73 105.41)
+		(uuid "48952553-3b3d-4323-b966-111f2ff64870")
+	)
+	(no_connect
+		(at 125.73 107.95)
+		(uuid "4a14f306-ad18-4419-ac7f-2ea8f2593846")
+	)
+	(no_connect
+		(at 166.37 46.99)
+		(uuid "55732560-6b24-419e-ab1d-2f4447c6a0b0")
+	)
+	(no_connect
+		(at 125.73 90.17)
+		(uuid "5ffec9ce-63ac-4a5d-a295-daffcf9fddfd")
+	)
+	(no_connect
+		(at 166.37 92.71)
+		(uuid "68191817-33dc-485c-b8b9-67a2e8c58511")
+	)
+	(no_connect
+		(at 166.37 67.31)
+		(uuid "6b506619-38d5-4e3f-9686-63412d7288bf")
+	)
+	(no_connect
+		(at 166.37 90.17)
+		(uuid "7ce36d81-3560-4fcb-9297-cbdeb39cc951")
+	)
+	(no_connect
 		(at 125.73 100.33)
 		(uuid "7d909829-891d-496e-a009-40494d1a30d6")
+	)
+	(no_connect
+		(at 166.37 97.79)
+		(uuid "a4be48be-9424-4f21-b607-157a22587379")
+	)
+	(no_connect
+		(at 166.37 85.09)
+		(uuid "a4e4f3c1-ac40-44df-9054-3f94cc0dea52")
+	)
+	(no_connect
+		(at 125.73 82.55)
+		(uuid "ca75ddaf-51d4-4ba1-aa0e-a55aee374cfd")
+	)
+	(no_connect
+		(at 125.73 92.71)
+		(uuid "d79daf7d-6d8f-4f26-bfa8-df2774bec5a6")
 	)
 	(wire
 		(pts
@@ -3177,6 +3233,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 74.93) (xy 78.74 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b1a4266-d930-4dfd-a71a-0ceeb023a868")
+	)
+	(wire
+		(pts
 			(xy 107.95 59.69) (xy 107.95 69.85)
 		)
 		(stroke
@@ -3194,16 +3260,6 @@
 			(type default)
 		)
 		(uuid "52f6fad7-04ec-4442-8b59-2fcad926a0af")
-	)
-	(wire
-		(pts
-			(xy 78.74 86.36) (xy 78.74 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52ff7c6c-a44c-4902-84e6-e4c3261c5869")
 	)
 	(wire
 		(pts
@@ -3337,7 +3393,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 58.42) (xy 78.74 58.42)
+			(xy 73.66 58.42) (xy 78.74 58.42)
 		)
 		(stroke
 			(width 0)
@@ -4057,6 +4113,17 @@
 		)
 		(uuid "a82c17af-45b9-4535-adeb-2b6186b061b1")
 	)
+	(hierarchical_label "BEEPER"
+		(shape output)
+		(at 166.37 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b3b9d343-a12d-49ca-a7ea-a21798534b7d")
+	)
 	(hierarchical_label "RX2"
 		(shape input)
 		(at 166.37 54.61 0)
@@ -4392,84 +4459,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 78.74 93.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1121f608-e4e8-48c0-aa5b-73f1746fa22b")
-		(property "Reference" "#PWR02"
-			(at 78.74 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 78.74 99.06 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 78.74 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 78.74 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 78.74 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3ca6c0e7-5fa3-4780-8a4b-f0015124dd2d")
-		)
-		(instances
-			(project "OpenFC"
-				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/f784b2dd-0f07-48ea-aab3-46efdfb7f07c"
-					(reference "#PWR02")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small_US")
 		(at 182.88 95.25 90)
 		(unit 1)
@@ -4650,7 +4639,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "8MHz"
+		(property "Value" "16MHz"
 			(at 98.425 59.6899 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4661,7 +4650,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
+		(property "Footprint" "Crystal:Crystal_SMD_2520-4Pin_2.5x2.0mm"
 			(at 95.25 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5216,6 +5205,7 @@
 	(symbol
 		(lib_id "Device:LED")
 		(at 87.63 74.93 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5542,6 +5532,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 73.66 74.93 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "80cbc355-b889-4b4c-a695-c17c51c4af19")
+		(property "Reference" "#PWR047"
+			(at 77.47 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 69.85 74.9299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.66 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 73.66 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eee3d7a7-68c4-4f20-b304-87b44dcad028")
+		)
+		(instances
+			(project "OpenFC"
+				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/f784b2dd-0f07-48ea-aab3-46efdfb7f07c"
+					(reference "#PWR047")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 236.22 69.85 0)
 		(unit 1)
@@ -5700,6 +5769,7 @@
 	(symbol
 		(lib_id "Device:LED")
 		(at 87.63 86.36 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5809,7 +5879,7 @@
 				)
 			)
 		)
-		(property "Value" "22pF"
+		(property "Value" "20pF"
 			(at 87.63 65.405 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6680,7 +6750,7 @@
 				)
 			)
 		)
-		(property "Value" "22pF"
+		(property "Value" "20pF"
 			(at 87.63 42.545 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6982,7 +7052,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 77.47 58.42 270)
+		(at 73.66 58.42 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6993,7 +7063,7 @@
 		(fields_autoplaced yes)
 		(uuid "fd6e31cc-1db1-46cb-8ecd-bb5015e59a8f")
 		(property "Reference" "#PWR01"
-			(at 71.12 58.42 0)
+			(at 67.31 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7004,7 +7074,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 74.295 58.4199 90)
+			(at 70.485 58.4199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7015,7 +7085,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 77.47 58.42 0)
+			(at 73.66 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7026,7 +7096,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 58.42 0)
+			(at 73.66 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7037,7 +7107,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 77.47 58.42 0)
+			(at 73.66 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

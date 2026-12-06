@@ -300,6 +300,249 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Transistor_BJT:SS8050"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SS8050"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.08 -7.366 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "http://www.secosgmbh.com/datasheet/products/SSMPTransistor/SOT-23/SS8050.pdf"
+				(at 5.08 -4.826 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" "General Purpose NPN Transistor, 1.5A Ic, 25V Vce, SOT-23"
+				(at 34.036 -2.286 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "NPN"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=B 2=E 3=C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "SS8050 NPN Transistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SS8050_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 0.635 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 1.905) (xy 0.635 -1.905)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.27 0)
+					(radius 2.8194)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SS8050_1_1"
+				(polyline
+					(pts
+						(xy 0.635 0.635) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 -0.635) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.778) (xy 1.778 -1.27) (xy 2.286 -2.286) (xy 1.27 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "E"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "openfc:TYPE-C16PQTWT"
 			(pin_numbers
 				(hide yes)
@@ -958,6 +1201,18 @@
 		(uuid "66626c6a-2a7c-49f8-b40b-83c1dff19313")
 	)
 	(rectangle
+		(start 105.41 146.05)
+		(end 173.99 187.96)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "752613d0-9680-4d9d-9a5a-8c69f88832cd")
+	)
+	(rectangle
 		(start 201.93 19.05)
 		(end 273.05 86.36)
 		(stroke
@@ -971,7 +1226,7 @@
 	)
 	(rectangle
 		(start 26.67 97.79)
-		(end 90.17 185.42)
+		(end 90.17 187.96)
 		(stroke
 			(width 0)
 			(type dash)
@@ -1004,6 +1259,18 @@
 			)
 		)
 		(uuid "80736a9a-3bd9-407d-84b1-d1e7fb97139b")
+	)
+	(text "BEEPER"
+		(exclude_from_sim no)
+		(at 112.522 144.018 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+			)
+		)
+		(uuid "90434669-88cd-40b9-8376-c447348c43f9")
 	)
 	(text "UARTS"
 		(exclude_from_sim no)
@@ -1048,6 +1315,18 @@
 		(uuid "551c7752-03df-405b-9261-fd6073781892")
 	)
 	(junction
+		(at 128.27 175.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8e2656ca-10cf-4efa-b593-5988d6568e6a")
+	)
+	(junction
+		(at 140.97 175.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "af052660-ab97-499b-bc38-982868202a1b")
+	)
+	(junction
 		(at 60.96 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1060,6 +1339,16 @@
 	(no_connect
 		(at 57.15 46.99)
 		(uuid "b3af7cda-26aa-4649-b362-d145a7242a3f")
+	)
+	(wire
+		(pts
+			(xy 140.97 171.45) (xy 140.97 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "072880d7-cec0-43e6-b679-6ccb2dd6fb50")
 	)
 	(wire
 		(pts
@@ -1090,6 +1379,26 @@
 			(type default)
 		)
 		(uuid "24bcc6c6-08ca-4943-ba13-ca2c4798e293")
+	)
+	(wire
+		(pts
+			(xy 128.27 175.26) (xy 130.81 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "263f75dc-1036-45c7-814c-7a5044a493e5")
+	)
+	(wire
+		(pts
+			(xy 133.35 166.37) (xy 128.27 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "297722e1-2f25-4b04-85c3-2b376f069992")
 	)
 	(wire
 		(pts
@@ -1223,6 +1532,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 151.13) (xy 140.97 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56d3ca25-0652-4d97-a85f-d3dccd7afeb6")
+	)
+	(wire
+		(pts
 			(xy 232.41 58.42) (xy 238.76 58.42)
 		)
 		(stroke
@@ -1313,6 +1632,26 @@
 	)
 	(wire
 		(pts
+			(xy 128.27 166.37) (xy 128.27 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a1f363d-c384-4790-8192-3437954ced1a")
+	)
+	(wire
+		(pts
+			(xy 125.73 175.26) (xy 128.27 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ac7ee90-6fea-4e30-a237-26cb0f600cf2")
+	)
+	(wire
+		(pts
 			(xy 35.56 54.61) (xy 39.37 54.61)
 		)
 		(stroke
@@ -1373,6 +1712,16 @@
 	)
 	(wire
 		(pts
+			(xy 115.57 175.26) (xy 120.65 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a9fa5db-9da2-4541-9d28-7497bc0822d1")
+	)
+	(wire
+		(pts
 			(xy 60.96 49.53) (xy 60.96 54.61)
 		)
 		(stroke
@@ -1390,6 +1739,16 @@
 			(type default)
 		)
 		(uuid "9cb1c427-b758-4e34-822f-d22dc1cee61c")
+	)
+	(wire
+		(pts
+			(xy 140.97 156.21) (xy 140.97 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d59d675-2a27-4614-8fdd-be3d4694d05d")
 	)
 	(wire
 		(pts
@@ -1473,6 +1832,16 @@
 	)
 	(wire
 		(pts
+			(xy 135.89 175.26) (xy 140.97 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbb92d0a-a7a9-49a9-805a-4de7650f2c07")
+	)
+	(wire
+		(pts
 			(xy 35.56 73.66) (xy 35.56 54.61)
 		)
 		(stroke
@@ -1550,6 +1919,16 @@
 			(type default)
 		)
 		(uuid "f80a81fa-4f11-40fa-ada1-b4ca2412dafb")
+	)
+	(wire
+		(pts
+			(xy 140.97 175.26) (xy 140.97 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe0f3e5d-b511-4a1e-87d0-9ba34e309dcf")
 	)
 	(wire
 		(pts
@@ -1670,7 +2049,7 @@
 		(uuid "54850be8-eec7-4398-b82e-2000436f1497")
 	)
 	(hierarchical_label "MOTOR2"
-		(shape output)
+		(shape input)
 		(at 232.41 58.42 180)
 		(effects
 			(font
@@ -1725,7 +2104,7 @@
 		(uuid "9b35e732-4e85-491e-9d29-1e67359b6b66")
 	)
 	(hierarchical_label "MOTOR3"
-		(shape output)
+		(shape input)
 		(at 232.41 62.23 180)
 		(effects
 			(font
@@ -1736,7 +2115,7 @@
 		(uuid "a6acc6c9-aebd-4d0c-a2bb-2791ec948e94")
 	)
 	(hierarchical_label "MOTOR4"
-		(shape output)
+		(shape input)
 		(at 232.41 66.04 180)
 		(effects
 			(font
@@ -1780,7 +2159,7 @@
 		(uuid "bbba3283-f510-4029-9172-712babce51da")
 	)
 	(hierarchical_label "MOTOR1"
-		(shape output)
+		(shape input)
 		(at 232.41 54.61 180)
 		(effects
 			(font
@@ -1811,6 +2190,17 @@
 			(justify left)
 		)
 		(uuid "cf18cebf-c742-4196-84df-8860b7374f32")
+	)
+	(hierarchical_label "BEEPER"
+		(shape input)
+		(at 115.57 175.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d50e88b2-e787-4ea8-bd93-cd67717bc62c")
 	)
 	(hierarchical_label "SWDIO"
 		(shape bidirectional)
@@ -1981,6 +2371,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x01_Socket")
+		(at 146.05 156.21 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "11d3ff66-257e-40de-a3cf-91d02ac9c5af")
+		(property "Reference" "P17"
+			(at 147.32 156.2101 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BEEPER"
+			(at 147.32 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
+			(at 146.05 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 146.05 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3b8c1438-68a2-447b-b4eb-548730ccd808")
+		)
+		(instances
+			(project "OpenFC"
+				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
+					(reference "P17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 52.07 134.62 0)
 		(unit 1)
@@ -2093,7 +2563,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 40.64 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -2150,7 +2620,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1893fa6d-8d91-4eb5-83da-fcd3f61616b3")
-		(property "Reference" "P23"
+		(property "Reference" "P25"
 			(at 168.91 48.2599 0)
 			(hide yes)
 			(show_name no)
@@ -2174,7 +2644,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 167.64 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -2213,7 +2683,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "P23")
+					(reference "P25")
 					(unit 1)
 				)
 			)
@@ -2378,7 +2848,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1be1964b-db67-432a-9bae-ca904c1a88fc")
-		(property "Reference" "P21"
+		(property "Reference" "P23"
 			(at 163.83 130.8101 0)
 			(hide yes)
 			(show_name no)
@@ -2402,7 +2872,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 162.56 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -2441,7 +2911,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "P21")
+					(reference "P23")
 					(unit 1)
 				)
 			)
@@ -2538,7 +3008,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "20d2479a-0213-49bd-872f-88e90c53cd69")
-		(property "Reference" "P19"
+		(property "Reference" "P21"
 			(at 163.83 123.1901 0)
 			(hide yes)
 			(show_name no)
@@ -2562,7 +3032,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 162.56 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -2601,7 +3071,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "P19")
+					(reference "P21")
 					(unit 1)
 				)
 			)
@@ -2619,7 +3089,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "21dabe3c-24e4-4634-a2f0-1f5b1cb6727c")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR046"
 			(at 226.06 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -2680,7 +3150,86 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "#PWR044")
+					(reference "#PWR046")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 133.35 151.13 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "265dd569-461a-43ad-9501-53e33515c12b")
+		(property "Reference" "#PWR042"
+			(at 137.16 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 129.54 151.1299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 133.35 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 133.35 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f340dac3-729e-4a7f-badf-651dc0b83176")
+		)
+		(instances
+			(project "OpenFC"
+				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -2722,7 +3271,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 40.64 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -2847,6 +3396,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 133.35 175.26 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "40ae580e-474e-4c95-aa8f-18c64a0b4290")
+		(property "Reference" "R15"
+			(at 133.35 181.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10K"
+			(at 133.35 179.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 133.35 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 133.35 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "617a3c53-0747-4524-b325-76fedf12c342")
+		)
+		(pin "1"
+			(uuid "d2e41fb3-40e1-4e96-81db-43a304340ea6")
+		)
+		(instances
+			(project "OpenFC"
+				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
+					(reference "R15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 52.07 161.29 0)
 		(unit 1)
@@ -2935,7 +3564,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4c859681-4f3b-4bb2-bd5f-fa463ac47ddb")
-		(property "Reference" "P30"
+		(property "Reference" "P32"
 			(at 245.11 54.6099 0)
 			(hide yes)
 			(show_name no)
@@ -2958,7 +3587,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 243.84 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2997,7 +3626,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "P30")
+					(reference "P32")
 					(unit 1)
 				)
 			)
@@ -3015,7 +3644,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4dfa66bd-0818-4b55-9cd6-6e1fb951ee6a")
-		(property "Reference" "P27"
+		(property "Reference" "P29"
 			(at 245.11 43.1799 0)
 			(hide yes)
 			(show_name no)
@@ -3039,7 +3668,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 243.84 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -3078,7 +3707,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "P27")
+					(reference "P29")
 					(unit 1)
 				)
 			)
@@ -3120,7 +3749,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 116.84 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -3200,7 +3829,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 116.84 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -3257,7 +3886,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5dd8c349-670d-47c3-84b8-da9362708490")
-		(property "Reference" "P25"
+		(property "Reference" "P27"
 			(at 168.91 58.4199 0)
 			(hide yes)
 			(show_name no)
@@ -3281,7 +3910,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 167.64 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -3320,7 +3949,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "P25")
+					(reference "P27")
 					(unit 1)
 				)
 			)
@@ -3575,7 +4204,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6f7ae789-a99f-4b14-969a-c41ace8180fd")
-		(property "Reference" "P24"
+		(property "Reference" "P26"
 			(at 168.91 53.3399 0)
 			(hide yes)
 			(show_name no)
@@ -3599,7 +4228,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 167.64 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -3638,7 +4267,117 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "P24")
+					(reference "P26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_BJT:SS8050")
+		(at 138.43 166.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "716bc7de-cac9-44c8-aac8-fa4edf7162af")
+		(property "Reference" "Q1"
+			(at 143.51 165.0999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SS8050"
+			(at 143.51 167.6399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 143.51 173.736 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.secosgmbh.com/datasheet/products/SSMPTransistor/SOT-23/SS8050.pdf"
+			(at 143.51 171.196 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "General Purpose NPN Transistor, 1.5A Ic, 25V Vce, SOT-23"
+			(at 172.466 168.656 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "NPN"
+			(at 138.43 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=B 2=E 3=C"
+			(at 138.43 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b48b22cf-4a34-449a-be2e-21396b5a52a3")
+		)
+		(pin "3"
+			(uuid "195e1491-6a8b-4675-b604-a3e74af59a36")
+		)
+		(pin "2"
+			(uuid "2d7296fe-bdf7-416b-94ec-ccc2ec140324")
+		)
+		(instances
+			(project "OpenFC"
+				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
+					(reference "Q1")
 					(unit 1)
 				)
 			)
@@ -3679,7 +4418,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 40.64 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -3891,7 +4630,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "86cff752-9384-4a7b-9eae-cc807ecd4c40")
-		(property "Reference" "P33"
+		(property "Reference" "P35"
 			(at 245.11 66.0399 0)
 			(hide yes)
 			(show_name no)
@@ -3914,7 +4653,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 243.84 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -3953,7 +4692,87 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "P33")
+					(reference "P35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 123.19 175.26 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8e32a779-2202-42e2-996e-7ada011766df")
+		(property "Reference" "R14"
+			(at 123.19 181.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1K"
+			(at 123.19 179.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 123.19 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 123.19 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "178a4ea4-a066-4bd1-a403-c816b5437419")
+		)
+		(pin "1"
+			(uuid "f9aabef6-de7a-4c05-9596-ad8e8829837d")
+		)
+		(instances
+			(project "OpenFC"
+				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -3971,7 +4790,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8ed92d32-43bb-42d4-8e1e-ed0e849262ac")
-		(property "Reference" "P29"
+		(property "Reference" "P31"
 			(at 245.11 50.7999 0)
 			(hide yes)
 			(show_name no)
@@ -3995,7 +4814,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 243.84 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -4034,7 +4853,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "P29")
+					(reference "P31")
 					(unit 1)
 				)
 			)
@@ -4052,7 +4871,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "90449633-4031-4f38-a9f9-594edbc3b237")
-		(property "Reference" "P18"
+		(property "Reference" "P20"
 			(at 163.83 119.3801 0)
 			(hide yes)
 			(show_name no)
@@ -4076,7 +4895,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 162.56 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -4115,7 +4934,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "P18")
+					(reference "P20")
 					(unit 1)
 				)
 			)
@@ -4133,7 +4952,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a2020062-a34d-4804-9e8b-f53c1a71e972")
-		(property "Reference" "P26"
+		(property "Reference" "P28"
 			(at 245.11 39.3699 0)
 			(hide yes)
 			(show_name no)
@@ -4157,7 +4976,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 243.84 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -4196,7 +5015,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "P26")
+					(reference "P28")
 					(unit 1)
 				)
 			)
@@ -4237,7 +5056,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 40.64 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -4372,7 +5191,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b0879cce-e1d5-4eb1-aa96-1e9318ec0375")
-		(property "Reference" "P17"
+		(property "Reference" "P19"
 			(at 163.83 115.5699 0)
 			(hide yes)
 			(show_name no)
@@ -4396,7 +5215,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 162.56 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -4435,7 +5254,85 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "P17")
+					(reference "P19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 140.97 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b638a696-a2fa-4b01-8c97-db2bf4eafdbc")
+		(property "Reference" "#PWR043"
+			(at 140.97 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 140.97 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 140.97 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 140.97 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 140.97 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f5e5a9f6-c205-4eb5-a194-4f0d3b9b021f")
+		)
+		(instances
+			(project "OpenFC"
+				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -4477,7 +5374,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 40.64 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -4534,7 +5431,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b6ede82d-c8ed-48d9-a245-409ad9d6eea9")
-		(property "Reference" "P16"
+		(property "Reference" "P18"
 			(at 163.83 111.7601 0)
 			(hide yes)
 			(show_name no)
@@ -4558,7 +5455,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 162.56 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -4597,7 +5494,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "P16")
+					(reference "P18")
 					(unit 1)
 				)
 			)
@@ -4639,7 +5536,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 40.64 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -4696,7 +5593,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c61eb322-d902-42ed-af0c-8e218bd5ec28")
-		(property "Reference" "P22"
+		(property "Reference" "P24"
 			(at 163.83 134.6201 0)
 			(hide yes)
 			(show_name no)
@@ -4720,7 +5617,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 162.56 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -4759,7 +5656,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "P22")
+					(reference "P24")
 					(unit 1)
 				)
 			)
@@ -4777,7 +5674,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c7dd62d5-4b1b-4a62-ba26-32ccfe77d9c7")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR045"
 			(at 151.13 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4838,7 +5735,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "#PWR043")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -4958,7 +5855,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 40.64 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -5038,7 +5935,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 40.64 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -5118,7 +6015,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 40.64 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -5253,7 +6150,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e22a2811-eaee-4ab5-b5a3-c67e2e7280f2")
-		(property "Reference" "P31"
+		(property "Reference" "P33"
 			(at 245.11 58.4199 0)
 			(hide yes)
 			(show_name no)
@@ -5276,7 +6173,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 243.84 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5315,7 +6212,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "P31")
+					(reference "P33")
 					(unit 1)
 				)
 			)
@@ -5333,7 +6230,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e3ddb3da-9710-43d0-97e1-55122d83b3f3")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR044"
 			(at 144.78 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -5394,7 +6291,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "#PWR042")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -5490,7 +6387,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ec30a79d-a5cb-4836-8811-7dd76e0fb095")
-		(property "Reference" "P28"
+		(property "Reference" "P30"
 			(at 245.11 46.9899 0)
 			(hide yes)
 			(show_name no)
@@ -5514,7 +6411,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 243.84 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -5553,7 +6450,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "P28")
+					(reference "P30")
 					(unit 1)
 				)
 			)
@@ -5570,7 +6467,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f00f8e15-7e75-472b-9eed-b92ea5295f63")
-		(property "Reference" "P32"
+		(property "Reference" "P34"
 			(at 245.11 62.2299 0)
 			(hide yes)
 			(show_name no)
@@ -5593,7 +6490,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 243.84 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -5632,7 +6529,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "P32")
+					(reference "P34")
 					(unit 1)
 				)
 			)
@@ -5674,7 +6571,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 40.64 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -5731,7 +6628,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f3131498-7a3d-4a53-9d8d-eb3fb3c5afe2")
-		(property "Reference" "P20"
+		(property "Reference" "P22"
 			(at 163.83 127.0001 0)
 			(hide yes)
 			(show_name no)
@@ -5755,7 +6652,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 162.56 127 0)
 			(hide yes)
 			(show_name no)
@@ -5794,7 +6691,7 @@
 		(instances
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
-					(reference "P20")
+					(reference "P22")
 					(unit 1)
 				)
 			)
@@ -5835,7 +6732,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 40.64 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -5916,7 +6813,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 40.64 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -5997,7 +6894,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
 			(at 116.84 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -6037,6 +6934,87 @@
 			(project "OpenFC"
 				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
 					(reference "P13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Socket")
+		(at 146.05 151.13 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fb18ebfd-1e38-4cd5-ac38-c09340438f82")
+		(property "Reference" "P16"
+			(at 147.32 151.1301 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 147.32 149.8601 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "openfc:PAD_W1.5_H2.0"
+			(at 146.05 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 146.05 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cab49224-611a-4167-a786-380f25a2098b")
+		)
+		(instances
+			(project "OpenFC"
+				(path "/03b2a324-d75a-4fd3-809e-e9820437662e/69b74d2e-c2c0-4916-bf6b-37c486e4425b"
+					(reference "P16")
 					(unit 1)
 				)
 			)
