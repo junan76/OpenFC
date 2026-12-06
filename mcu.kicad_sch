@@ -2880,6 +2880,10 @@
 		(uuid "029c824c-89e9-4645-ba44-ba6f2cc79cc2")
 	)
 	(no_connect
+		(at 125.73 97.79)
+		(uuid "07ee0924-e65b-438a-8737-e89eca73f3e5")
+	)
+	(no_connect
 		(at 166.37 49.53)
 		(uuid "1264b091-e7a5-46f0-8f97-40fb191e8672")
 	)
@@ -2908,12 +2912,20 @@
 		(uuid "6b506619-38d5-4e3f-9686-63412d7288bf")
 	)
 	(no_connect
+		(at 125.73 95.25)
+		(uuid "6eb97257-75d8-47ef-9a1c-7df6d89204be")
+	)
+	(no_connect
 		(at 166.37 90.17)
 		(uuid "7ce36d81-3560-4fcb-9297-cbdeb39cc951")
 	)
 	(no_connect
 		(at 125.73 100.33)
 		(uuid "7d909829-891d-496e-a009-40494d1a30d6")
+	)
+	(no_connect
+		(at 125.73 85.09)
+		(uuid "9a14c3dd-7f66-484f-9aa4-6d53fe7e31d3")
 	)
 	(no_connect
 		(at 166.37 97.79)
@@ -2926,6 +2938,10 @@
 	(no_connect
 		(at 125.73 82.55)
 		(uuid "ca75ddaf-51d4-4ba1-aa0e-a55aee374cfd")
+	)
+	(no_connect
+		(at 166.37 110.49)
+		(uuid "d6131443-9376-446c-a1e4-915c46379b61")
 	)
 	(no_connect
 		(at 125.73 92.71)
@@ -3871,17 +3887,6 @@
 		)
 		(uuid "e21288c9-2932-4ff3-b612-5cfe58239e03")
 	)
-	(hierarchical_label "RX4"
-		(shape input)
-		(at 125.73 97.79 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "0570a1ef-6c8a-496f-b6ae-480ff64fa717")
-	)
 	(hierarchical_label "RX3"
 		(shape input)
 		(at 166.37 118.11 0)
@@ -3903,17 +3908,6 @@
 			(justify left)
 		)
 		(uuid "1947a6b9-61bb-4bae-ac66-e24039b2312e")
-	)
-	(hierarchical_label "TX4"
-		(shape output)
-		(at 125.73 95.25 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1f21267f-4d1e-4de0-b8f0-184de5cd57f9")
 	)
 	(hierarchical_label "ADC_VBAT"
 		(shape input)
@@ -4113,17 +4107,6 @@
 		)
 		(uuid "a82c17af-45b9-4535-adeb-2b6186b061b1")
 	)
-	(hierarchical_label "BEEPER"
-		(shape output)
-		(at 166.37 110.49 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b3b9d343-a12d-49ca-a7ea-a21798534b7d")
-	)
 	(hierarchical_label "RX2"
 		(shape input)
 		(at 166.37 54.61 0)
@@ -4178,17 +4161,6 @@
 			(justify left)
 		)
 		(uuid "efcff58f-e771-4fa0-b901-248e7e09c9c8")
-	)
-	(hierarchical_label "TX6"
-		(shape output)
-		(at 125.73 85.09 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f9b0b6ba-2511-4f9a-8b27-a845f4577898")
 	)
 	(hierarchical_label "RX5"
 		(shape input)

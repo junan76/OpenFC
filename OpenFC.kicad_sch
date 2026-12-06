@@ -7,7 +7,7 @@
 	(lib_symbols)
 	(wire
 		(pts
-			(xy 168.91 137.16) (xy 190.5 137.16)
+			(xy 168.91 128.27) (xy 190.5 128.27)
 		)
 		(stroke
 			(width 0)
@@ -167,16 +167,6 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 134.62) (xy 190.5 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5bbd2e00-7972-4c0f-9f7d-5a38264372f0")
-	)
-	(wire
-		(pts
 			(xy 168.91 64.77) (xy 190.5 64.77)
 		)
 		(stroke
@@ -207,16 +197,6 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 128.27) (xy 190.5 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "85a7afc4-7127-46bf-9a93-10713f842132")
-	)
-	(wire
-		(pts
 			(xy 85.09 46.99) (xy 85.09 57.15)
 		)
 		(stroke
@@ -234,16 +214,6 @@
 			(type default)
 		)
 		(uuid "87ae249a-b910-47ed-baec-d3430f46b784")
-	)
-	(wire
-		(pts
-			(xy 168.91 101.6) (xy 190.5 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f4e9118-91a4-4f0f-af63-fb1676e1335f")
 	)
 	(wire
 		(pts
@@ -284,16 +254,6 @@
 			(type default)
 		)
 		(uuid "a25e1ab0-3ccb-4fe5-8472-8f600cb323d3")
-	)
-	(wire
-		(pts
-			(xy 168.91 130.81) (xy 190.5 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b03684e3-95a0-4a3e-9c18-8ec92f59e3fd")
 	)
 	(wire
 		(pts
@@ -726,18 +686,8 @@
 			)
 		)
 		(pin "RX6" output
-			(at 190.5 137.16 180)
-			(uuid "246abaad-6295-44e6-b033-6b75b4778805")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "TX4" input
 			(at 190.5 128.27 180)
-			(uuid "00794bbd-8ab7-42ae-8390-7ee287f8e583")
+			(uuid "246abaad-6295-44e6-b033-6b75b4778805")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -765,26 +715,6 @@
 				(justify left)
 			)
 		)
-		(pin "RX4" output
-			(at 190.5 130.81 180)
-			(uuid "aa48bceb-ffc9-4d92-bd42-18d8a39ac49e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "TX6" input
-			(at 190.5 134.62 180)
-			(uuid "d5c365f2-23b2-4cd3-8a1d-088683d6d7b3")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "RX1" output
 			(at 190.5 111.76 180)
 			(uuid "5dbf8695-0c0e-4170-98ae-48ab7aa92b83")
@@ -798,16 +728,6 @@
 		(pin "TX2" input
 			(at 190.5 115.57 180)
 			(uuid "f4f31692-a597-47a9-aee3-122f9452ae81")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "BEEPER" input
-			(at 190.5 101.6 180)
-			(uuid "e1bf0d9a-7fce-40c0-8b80-c0740c27d03d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1177,26 +1097,6 @@
 				(justify right)
 			)
 		)
-		(pin "RX4" input
-			(at 168.91 130.81 0)
-			(uuid "a13141c7-f96f-4721-9fb0-d01183b653ef")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "TX6" output
-			(at 168.91 134.62 0)
-			(uuid "a464d5a2-f7fe-42a2-aae5-e69ee3a5c4d1")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "TX2" output
 			(at 168.91 115.57 0)
 			(uuid "eb820531-9cea-4b17-ac14-1697bd110a6c")
@@ -1218,18 +1118,8 @@
 			)
 		)
 		(pin "RX6" input
-			(at 168.91 137.16 0)
-			(uuid "def3b39d-5f64-4bde-b20a-8cae2ab7ad4d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "TX4" output
 			(at 168.91 128.27 0)
-			(uuid "0fc7a940-94a7-41c0-a39d-ad9efd4e340d")
+			(uuid "def3b39d-5f64-4bde-b20a-8cae2ab7ad4d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1240,16 +1130,6 @@
 		(pin "RX1" input
 			(at 168.91 111.76 0)
 			(uuid "14f0922a-bd65-46e8-8362-93f71595fd6e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "BEEPER" output
-			(at 168.91 101.6 0)
-			(uuid "6d4bac5c-81e2-429b-af86-a14f479e9b62")
 			(effects
 				(font
 					(size 1.27 1.27)
