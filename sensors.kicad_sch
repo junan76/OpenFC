@@ -4,6 +4,12 @@
 	(generator_version "10.0")
 	(uuid "2f231358-b6d5-40dd-a161-c028e8a3cdca")
 	(paper "A4")
+	(title_block
+		(title "OpenFC-Lite")
+		(date "2026-12-01")
+		(rev "0.0.1")
+		(company "MadrioFPV")
+	)
 	(lib_symbols
 		(symbol "Device:C_Small"
 			(pin_numbers
